@@ -1,0 +1,2 @@
+"""Income prediction project package."""
+
